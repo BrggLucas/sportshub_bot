@@ -1,0 +1,13 @@
+/_build/
+/cover/
+/deps/
+/doc/
+/tmp/
+erl_crash.dump
+*.ez
+meu_bot-*.tar
+.env
+.env.*
+!.env.example
+favoritos.json
+
